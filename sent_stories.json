@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "GPT‑6.2",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "Claude",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "Mistral Large 4",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "Partial Routing: Trace‑Tuned Delegation for Resource‑Efficient Agentic Workflows",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "Onset",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "Contral",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "VU Venture Partners",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
-      "headline": "JioAstro",
-      "sent_at": "2026-11-27T08:58:13.497857+00:00"
-    },
-    {
       "headline": "Claude (Unreleased)",
       "sent_at": "2026-11-28T01:01:36.026606+00:00"
     },
@@ -83,6 +51,22 @@
     {
       "headline": "OpenCrawl",
       "sent_at": "2026-11-28T08:19:08.807283+00:00"
+    },
+    {
+      "headline": "Claude (Anthropic)",
+      "sent_at": "2026-11-29T01:01:30.298370+00:00"
+    },
+    {
+      "headline": "Recompose (Samsung)",
+      "sent_at": "2026-11-29T01:01:30.298370+00:00"
+    },
+    {
+      "headline": "M (Kabeer Biswas)",
+      "sent_at": "2026-11-29T01:01:30.298370+00:00"
+    },
+    {
+      "headline": "Embo",
+      "sent_at": "2026-11-29T01:01:30.298370+00:00"
     }
   ]
 }
