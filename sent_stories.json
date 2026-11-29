@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Claude (Unreleased)",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
-      "headline": "Mistral Open‑Weight Models",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
-      "headline": "Context Scaling",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
-      "headline": "Depost AI",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
-      "headline": "Woomool",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
-      "headline": "VU Venture Partners",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
-      "headline": "M (Dunzo founder’s startup)",
-      "sent_at": "2026-11-28T01:01:36.026606+00:00"
-    },
-    {
       "headline": "OpenCrawl",
       "sent_at": "2026-11-28T08:19:08.807283+00:00"
     },
@@ -67,6 +39,30 @@
     {
       "headline": "Embo",
       "sent_at": "2026-11-29T01:01:30.298370+00:00"
+    },
+    {
+      "headline": "Gemini 4",
+      "sent_at": "2026-11-29T07:51:26.115081+00:00"
+    },
+    {
+      "headline": "Claude",
+      "sent_at": "2026-11-29T07:51:26.115081+00:00"
+    },
+    {
+      "headline": "Recompose",
+      "sent_at": "2026-11-29T07:51:26.115081+00:00"
+    },
+    {
+      "headline": "Claude API",
+      "sent_at": "2026-11-29T07:51:26.115081+00:00"
+    },
+    {
+      "headline": "M",
+      "sent_at": "2026-11-29T07:51:26.115081+00:00"
+    },
+    {
+      "headline": "Embo",
+      "sent_at": "2026-11-29T07:51:26.115081+00:00"
     }
   ]
 }
