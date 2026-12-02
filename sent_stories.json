@@ -1,58 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Clipstral",
-      "sent_at": "2026-12-01T01:01:43.919332+00:00"
-    },
-    {
-      "headline": "Olmicro",
-      "sent_at": "2026-12-01T01:01:43.919332+00:00"
-    },
-    {
-      "headline": "Granite Docling V2",
-      "sent_at": "2026-12-01T01:01:43.919332+00:00"
-    },
-    {
-      "headline": "AutoFA",
-      "sent_at": "2026-12-01T01:01:43.919332+00:00"
-    },
-    {
-      "headline": "Amazon Quick Workspace",
-      "sent_at": "2026-12-01T01:01:43.919332+00:00"
-    },
-    {
-      "headline": "Voxtral Transcribe 3",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "DR Tulu 2",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "Shirudo",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "StateForge",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "Besydr",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "Inba",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "Ixana",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
-      "headline": "Soket AI",
-      "sent_at": "2026-12-01T16:30:01.310840+00:00"
-    },
-    {
       "headline": "Voxtral Transcribe 3",
       "sent_at": "2026-12-02T01:01:35.964757+00:00"
     },
@@ -83,6 +31,34 @@
     {
       "headline": "Indian startup funding",
       "sent_at": "2026-12-02T01:01:35.964757+00:00"
+    },
+    {
+      "headline": "GLM‑5.4",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
+    },
+    {
+      "headline": "Dots Plus",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
+    },
+    {
+      "headline": "GPT‑6.2 Cyber",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
+    },
+    {
+      "headline": "Amazon Ergo",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
+    },
+    {
+      "headline": "Next Gen Zaps",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
+    },
+    {
+      "headline": "Ora",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
+    },
+    {
+      "headline": "Discovery Loop",
+      "sent_at": "2026-12-02T21:55:54.663601+00:00"
     }
   ]
 }
