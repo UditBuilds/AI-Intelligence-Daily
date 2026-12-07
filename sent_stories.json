@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Crashtral",
-      "sent_at": "2026-12-06T08:00:31.290797+00:00"
-    },
-    {
-      "headline": "Cognition",
-      "sent_at": "2026-12-06T08:00:31.290797+00:00"
-    },
-    {
-      "headline": "NeuralGarage",
-      "sent_at": "2026-12-06T08:00:31.290797+00:00"
-    },
-    {
       "headline": "GPT‑6.3 Astra",
       "sent_at": "2026-12-07T01:01:37.593831+00:00"
     },
@@ -51,6 +39,38 @@
     {
       "headline": "Qwen4",
       "sent_at": "2026-12-07T01:01:37.593831+00:00"
+    },
+    {
+      "headline": "GPT 6.3 Astra",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "Frontier Claude",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "Qwen4",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "Autonomous Decision Analysis with LLMs",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "Opaline",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "OpenBase",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "Coram AI",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
+    },
+    {
+      "headline": "India’s AI funding shift",
+      "sent_at": "2026-12-07T08:48:55.084027+00:00"
     }
   ]
 }
