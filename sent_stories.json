@@ -1,78 +1,6 @@
 {
   "sent": [
     {
-      "headline": "GPT‑6.3 Astra",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "GPT‑6.3 Astra API",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Qwen4",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Qwen4",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Claude Sonnet 5.5",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Claude Sonnet 5.5",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Coram AI",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Indian startup wave",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "OpenAI GPT‑6.3 Astra API",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "Qwen4",
-      "sent_at": "2026-12-07T01:01:37.593831+00:00"
-    },
-    {
-      "headline": "GPT 6.3 Astra",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "Frontier Claude",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "Qwen4",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "Autonomous Decision Analysis with LLMs",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "Opaline",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "OpenBase",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "Coram AI",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
-      "headline": "India’s AI funding shift",
-      "sent_at": "2026-12-07T08:48:55.084027+00:00"
-    },
-    {
       "headline": "Clipstral",
       "sent_at": "2026-12-08T01:01:32.285598+00:00"
     },
@@ -99,6 +27,38 @@
     {
       "headline": "Viktor",
       "sent_at": "2026-12-08T01:01:32.285598+00:00"
+    },
+    {
+      "headline": "Gemini Coding Models",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "Claude",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "Kaggle AI Evaluation Intensive",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "TraceGate: Cross‑Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "Trigger.dev",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "Jolt",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "Viktor",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
+    },
+    {
+      "headline": "India AI Startup Funding",
+      "sent_at": "2026-12-08T11:10:10.048649+00:00"
     }
   ]
 }
