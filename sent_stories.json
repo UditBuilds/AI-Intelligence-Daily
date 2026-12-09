@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Gemini Coding Models",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "Claude",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "Kaggle AI Evaluation Intensive",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "TraceGate: Cross‑Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "Trigger.dev",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "Jolt",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "Viktor",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
-      "headline": "India AI Startup Funding",
-      "sent_at": "2026-12-08T11:10:10.048649+00:00"
-    },
-    {
       "headline": "Codex",
       "sent_at": "2026-12-09T01:01:34.560269+00:00"
     },
@@ -51,6 +19,30 @@
     {
       "headline": "Signal",
       "sent_at": "2026-12-09T01:01:34.560269+00:00"
+    },
+    {
+      "headline": "Codex",
+      "sent_at": "2026-12-09T11:52:59.873710+00:00"
+    },
+    {
+      "headline": "Nano Banana 3",
+      "sent_at": "2026-12-09T11:52:59.873710+00:00"
+    },
+    {
+      "headline": "GPT‑6.3",
+      "sent_at": "2026-12-09T11:52:59.873710+00:00"
+    },
+    {
+      "headline": "Orthogonal Scaling in Agentic AI",
+      "sent_at": "2026-12-09T11:52:59.873710+00:00"
+    },
+    {
+      "headline": "Canva Cora",
+      "sent_at": "2026-12-09T11:52:59.873710+00:00"
+    },
+    {
+      "headline": "Doan",
+      "sent_at": "2026-12-09T11:52:59.873710+00:00"
     }
   ]
 }
