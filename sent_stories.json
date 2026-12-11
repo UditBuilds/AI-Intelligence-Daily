@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Astra",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
-      "headline": "Google AI Ultra",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
-      "headline": "Dots for Codex CLI",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
-      "headline": "camelRun",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
-      "headline": "Gemini Minis",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
-      "headline": "Curium",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
-      "headline": "JISHIN",
-      "sent_at": "2026-12-10T14:46:31.092399+00:00"
-    },
-    {
       "headline": "GPT‑6.2 Astra",
       "sent_at": "2026-12-11T01:01:34.988667+00:00"
     },
@@ -43,6 +15,34 @@
     {
       "headline": "HomeView AI Chat",
       "sent_at": "2026-12-11T01:01:34.988667+00:00"
+    },
+    {
+      "headline": "SynthID Detector",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
+    },
+    {
+      "headline": "Playground",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
+    },
+    {
+      "headline": "Search Live",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
+    },
+    {
+      "headline": "Claude Duet",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
+    },
+    {
+      "headline": "Brandfetch for ChatGPT",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
+    },
+    {
+      "headline": "ZFunds",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
+    },
+    {
+      "headline": "Rogo",
+      "sent_at": "2026-12-11T15:37:32.617297+00:00"
     }
   ]
 }
