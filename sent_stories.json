@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "GPT‑6.3 Astra",
-      "sent_at": "2026-12-12T01:01:36.125511+00:00"
-    },
-    {
-      "headline": "Lumo Code",
-      "sent_at": "2026-12-12T01:01:36.125511+00:00"
-    },
-    {
-      "headline": "SynthID Detector",
-      "sent_at": "2026-12-12T01:01:36.125511+00:00"
-    },
-    {
-      "headline": "ZFunds",
-      "sent_at": "2026-12-12T01:01:36.125511+00:00"
-    },
-    {
-      "headline": "Amazon India AI Initiative",
-      "sent_at": "2026-12-12T01:01:36.125511+00:00"
-    },
-    {
       "headline": "GPT‑6.3 Astra",
       "sent_at": "2026-12-12T15:00:19.806484+00:00"
     },
@@ -79,6 +59,22 @@
     {
       "headline": "OpenAI",
       "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "GPT‑6.3 Astra",
+      "sent_at": "2026-12-13T13:45:33.042405+00:00"
+    },
+    {
+      "headline": "LittlePost",
+      "sent_at": "2026-12-13T13:45:33.042405+00:00"
+    },
+    {
+      "headline": "New Lantern",
+      "sent_at": "2026-12-13T13:45:33.042405+00:00"
+    },
+    {
+      "headline": "Blue Origin",
+      "sent_at": "2026-12-13T13:45:33.042405+00:00"
     }
   ]
 }
