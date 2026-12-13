@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "SynthID Detector",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
-      "headline": "Playground",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
-      "headline": "Search Live",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
-      "headline": "Claude Duet",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
-      "headline": "Brandfetch for ChatGPT",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
-      "headline": "ZFunds",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
-      "headline": "Rogo",
-      "sent_at": "2026-12-11T15:37:32.617297+00:00"
-    },
-    {
       "headline": "GPT‑6.3 Astra",
       "sent_at": "2026-12-12T01:01:36.125511+00:00"
     },
@@ -79,6 +51,34 @@
     {
       "headline": "AMD $8.2 B AI deal",
       "sent_at": "2026-12-12T15:00:19.806484+00:00"
+    },
+    {
+      "headline": "GPT‑6.3 Astra",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "GPT‑6.3 Astra",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "Qwen‑SVG: Unified Vision‑Language‑Audio Generation via Pure Code Representation",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "POKO",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "Mercor",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "Indian AI Funding Round",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
+    },
+    {
+      "headline": "OpenAI",
+      "sent_at": "2026-12-13T01:01:30.084955+00:00"
     }
   ]
 }
