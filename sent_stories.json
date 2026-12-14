@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "GPT‑6.3 Astra",
-      "sent_at": "2026-12-13T13:45:33.042405+00:00"
-    },
-    {
-      "headline": "LittlePost",
-      "sent_at": "2026-12-13T13:45:33.042405+00:00"
-    },
-    {
-      "headline": "New Lantern",
-      "sent_at": "2026-12-13T13:45:33.042405+00:00"
-    },
-    {
-      "headline": "Blue Origin",
-      "sent_at": "2026-12-13T13:45:33.042405+00:00"
-    },
-    {
       "headline": "GPT‑6.3 Astra",
       "sent_at": "2026-12-14T01:01:36.220991+00:00"
     },
@@ -27,6 +11,34 @@
     {
       "headline": "New Lantern",
       "sent_at": "2026-12-14T01:01:36.220991+00:00"
+    },
+    {
+      "headline": "Astra 6.3",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
+    },
+    {
+      "headline": "Claude Explore",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
+    },
+    {
+      "headline": "Mistral‑Darija",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
+    },
+    {
+      "headline": "Enio",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
+    },
+    {
+      "headline": "Google Antigravity v2.39.0",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
+    },
+    {
+      "headline": "India‑wide startup funding",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
+    },
+    {
+      "headline": "Modi‑Pichai AI talks",
+      "sent_at": "2026-12-14T14:45:04.078000+00:00"
     }
   ]
 }
