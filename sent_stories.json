@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Astra 6.3",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
-      "headline": "Claude Explore",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
-      "headline": "Mistral‑Darija",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
-      "headline": "Enio",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
-      "headline": "Google Antigravity v2.39.0",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
-      "headline": "India‑wide startup funding",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
-      "headline": "Modi‑Pichai AI talks",
-      "sent_at": "2026-12-14T14:45:04.078000+00:00"
-    },
-    {
       "headline": "Skydive",
       "sent_at": "2026-12-15T01:01:39.288193+00:00"
     },
@@ -59,6 +31,38 @@
     {
       "headline": "Indian startup boom",
       "sent_at": "2026-12-15T01:01:39.288193+00:00"
+    },
+    {
+      "headline": "GPT‑6.1 Sol",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "Gemini 4",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "Lyria 4",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "CloudGym: AI Agents Manage Shared Cloud Infrastructure",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "Claude Widgets",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "Stack Overflow for Agents",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "humanizetech.ai",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
+    },
+    {
+      "headline": "All Purpose",
+      "sent_at": "2026-12-16T01:01:35.612457+00:00"
     }
   ]
 }
