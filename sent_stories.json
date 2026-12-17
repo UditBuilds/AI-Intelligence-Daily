@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "GPT‑6.1 Sol",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "Gemini 4",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "Lyria 4",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "CloudGym: AI Agents Manage Shared Cloud Infrastructure",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "Claude Widgets",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "Stack Overflow for Agents",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "humanizetech.ai",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
-      "headline": "All Purpose",
-      "sent_at": "2026-12-16T01:01:35.612457+00:00"
-    },
-    {
       "headline": "GPT‑6 Cyber",
       "sent_at": "2026-12-16T11:53:35.596855+00:00"
     },
@@ -63,6 +31,38 @@
     {
       "headline": "humanizetech.ai",
       "sent_at": "2026-12-16T11:53:35.596855+00:00"
+    },
+    {
+      "headline": "Gemini Titanium",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "Gemini 4 Argon",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "Claude for Outlook",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "RSIGraph: Recursively Self‑Improving Planner for Scalable Graph Reasoning",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "Muse (Meta)",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "ChatGPT Skydive",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "Kello",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
+    },
+    {
+      "headline": "GrowthCap Ventures",
+      "sent_at": "2026-12-17T06:25:30.459167+00:00"
     }
   ]
 }
