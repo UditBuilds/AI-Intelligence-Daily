@@ -1,78 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Gemini Titanium",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "Gemini 4 Argon",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "Claude for Outlook",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "RSIGraph: Recursively Self‑Improving Planner for Scalable Graph Reasoning",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "Muse (Meta)",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "ChatGPT Skydive",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "Kello",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "GrowthCap Ventures",
-      "sent_at": "2026-12-17T06:25:30.459167+00:00"
-    },
-    {
-      "headline": "Mistral 5",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "EmbeddingGemma",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "GPT‑6.3 Astra",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "Frames: The Prompt Cache as a Third Category of Agent Context",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "Search Everything",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "Metergraph Fine‑Tuned Models",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "Plutas.ai",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "InCore Semiconductors",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "EmbeddingGemma",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
-      "headline": "Search Everything",
-      "sent_at": "2026-12-18T01:01:33.878823+00:00"
-    },
-    {
       "headline": "GPT‑6.3 Astra",
       "sent_at": "2026-12-18T05:47:23.834264+00:00"
     },
@@ -103,6 +31,38 @@
     {
       "headline": "GPT‑6.3 Astra",
       "sent_at": "2026-12-18T05:47:23.834264+00:00"
+    },
+    {
+      "headline": "GPT‑Live‑1.2",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "GPT‑6.3 Astra",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "Intelligent UI",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "Reliable Activation Steering under Sampling",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "Radiq",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "TinySearch",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "humanizetech.ai",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
+    },
+    {
+      "headline": "Plutas.ai",
+      "sent_at": "2026-12-19T01:01:52.877253+00:00"
     }
   ]
 }
