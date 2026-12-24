@@ -1,64 +1,40 @@
 {
   "sent": [
     {
-      "headline": "GPT‑Ada",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
-    },
-    {
       "headline": "Claude Opus 5.6",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "OpenAI Voyager",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "headline": "Claude Sonnet 5.6",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "Consilient persona induction from observed behaviour",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "headline": "Gemini 4 Neon 2",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "Instinct",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "headline": "Production Engineering Benchmark (PEB)",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "Claude Opus 5.6 API",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "headline": "Violet Phone",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "India’s AI Startups",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "headline": "Friend AI pendant",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "NuPlay AI",
-      "sent_at": "2026-12-22T01:01:36.803454+00:00"
+      "headline": "Palo Alto Networks → Terra Security",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "GPT‑6.2 Cyber",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
+      "headline": "Indian AI startups raise $1.68 B (2026)",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     },
     {
-      "headline": "Claude Opus 5.6",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
-    },
-    {
-      "headline": "LFM3 + DFlash2",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
-    },
-    {
-      "headline": "Instinct",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
-    },
-    {
-      "headline": "OpenAI Cybersecurity Model",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
-    },
-    {
-      "headline": "NuPlay AI",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
-    },
-    {
-      "headline": "Lymph Labs",
-      "sent_at": "2026-12-22T06:57:22.992897+00:00"
+      "headline": "and",
+      "sent_at": "2026-12-24T06:35:32.400019+00:00"
     }
   ]
 }
