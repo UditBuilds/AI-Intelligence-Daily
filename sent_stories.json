@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Claude Opus 5.6",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
-      "headline": "Gemini 4 Argon",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
-      "headline": "EIM‑1",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
-      "headline": "BV‑SALA Savings Layer",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
-      "headline": "Things",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
-      "headline": "Rabbit R1 OS3",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
-      "headline": "Longshot Capital",
-      "sent_at": "2026-12-25T06:49:05.197196+00:00"
-    },
-    {
       "headline": "Claude",
       "sent_at": "2026-12-26T01:01:55.489578+00:00"
     },
@@ -63,6 +35,30 @@
     {
       "headline": "Indian startup round",
       "sent_at": "2026-12-26T06:30:02.847952+00:00"
+    },
+    {
+      "headline": "Claude 6",
+      "sent_at": "2026-12-27T01:01:34.634014+00:00"
+    },
+    {
+      "headline": "Grok 4.8",
+      "sent_at": "2026-12-27T01:01:34.634014+00:00"
+    },
+    {
+      "headline": "Gemini 5",
+      "sent_at": "2026-12-27T01:01:34.634014+00:00"
+    },
+    {
+      "headline": "Bengaluru AI Funding",
+      "sent_at": "2026-12-27T01:01:34.634014+00:00"
+    },
+    {
+      "headline": "Weekly Indian AI Deals",
+      "sent_at": "2026-12-27T01:01:34.634014+00:00"
+    },
+    {
+      "headline": "Grok 4.8 API",
+      "sent_at": "2026-12-27T01:01:34.634014+00:00"
     }
   ]
 }
