@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Claude",
-      "sent_at": "2026-12-26T01:01:55.489578+00:00"
-    },
-    {
-      "headline": "Gemini 4",
-      "sent_at": "2026-12-26T01:01:55.489578+00:00"
-    },
-    {
-      "headline": "Grok 4.8",
-      "sent_at": "2026-12-26T01:01:55.489578+00:00"
-    },
-    {
-      "headline": "BV‑SALA Savings Layer",
-      "sent_at": "2026-12-26T01:01:55.489578+00:00"
-    },
-    {
-      "headline": "Neutrino‑2",
-      "sent_at": "2026-12-26T01:01:55.489578+00:00"
-    },
-    {
       "headline": "Gemini 4",
       "sent_at": "2026-12-26T06:30:02.847952+00:00"
     },
@@ -59,6 +39,22 @@
     {
       "headline": "Grok 4.8 API",
       "sent_at": "2026-12-27T01:01:34.634014+00:00"
+    },
+    {
+      "headline": "Claude",
+      "sent_at": "2026-12-27T06:20:37.943990+00:00"
+    },
+    {
+      "headline": "Grok 4.8",
+      "sent_at": "2026-12-27T06:20:37.943990+00:00"
+    },
+    {
+      "headline": "Nemotron 4",
+      "sent_at": "2026-12-27T06:20:37.943990+00:00"
+    },
+    {
+      "headline": "Bengaluru AI Funding",
+      "sent_at": "2026-12-27T06:20:37.943990+00:00"
     }
   ]
 }
