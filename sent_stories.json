@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Claude",
-      "sent_at": "2026-12-27T06:20:37.943990+00:00"
-    },
-    {
-      "headline": "Grok 4.8",
-      "sent_at": "2026-12-27T06:20:37.943990+00:00"
-    },
-    {
-      "headline": "Nemotron 4",
-      "sent_at": "2026-12-27T06:20:37.943990+00:00"
-    },
-    {
-      "headline": "Bengaluru AI Funding",
-      "sent_at": "2026-12-27T06:20:37.943990+00:00"
-    },
-    {
       "headline": "Gemini 4",
       "sent_at": "2026-12-28T01:01:40.962707+00:00"
     },
@@ -31,6 +15,26 @@
     {
       "headline": "Mistral AI security breach",
       "sent_at": "2026-12-28T01:01:40.962707+00:00"
+    },
+    {
+      "headline": "Claude Desktop",
+      "sent_at": "2026-12-28T07:16:04.254988+00:00"
+    },
+    {
+      "headline": "Gemini",
+      "sent_at": "2026-12-28T07:16:04.254988+00:00"
+    },
+    {
+      "headline": "Claude API",
+      "sent_at": "2026-12-28T07:16:04.254988+00:00"
+    },
+    {
+      "headline": "Global AI Funding",
+      "sent_at": "2026-12-28T07:16:04.254988+00:00"
+    },
+    {
+      "headline": "Indian Startup Wave",
+      "sent_at": "2026-12-28T07:16:04.254988+00:00"
     }
   ]
 }
