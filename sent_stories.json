@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Gemini 4",
-      "sent_at": "2026-12-28T01:01:40.962707+00:00"
-    },
-    {
-      "headline": "Tower of HN",
-      "sent_at": "2026-12-28T01:01:40.962707+00:00"
-    },
-    {
-      "headline": "Indian AI startups",
-      "sent_at": "2026-12-28T01:01:40.962707+00:00"
-    },
-    {
-      "headline": "Mistral AI security breach",
-      "sent_at": "2026-12-28T01:01:40.962707+00:00"
-    },
-    {
-      "headline": "Claude Desktop",
-      "sent_at": "2026-12-28T07:16:04.254988+00:00"
-    },
-    {
-      "headline": "Gemini",
-      "sent_at": "2026-12-28T07:16:04.254988+00:00"
-    },
-    {
-      "headline": "Claude API",
-      "sent_at": "2026-12-28T07:16:04.254988+00:00"
-    },
-    {
-      "headline": "Global AI Funding",
-      "sent_at": "2026-12-28T07:16:04.254988+00:00"
-    },
-    {
-      "headline": "Indian Startup Wave",
-      "sent_at": "2026-12-28T07:16:04.254988+00:00"
-    },
-    {
       "headline": "Claude Opus 4",
       "sent_at": "2026-12-29T01:01:40.636555+00:00"
     },
@@ -59,6 +23,34 @@
     {
       "headline": "ETtech State of Startups Survey",
       "sent_at": "2026-12-29T01:01:40.636555+00:00"
+    },
+    {
+      "headline": "Claude Opus 5.6",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+    },
+    {
+      "headline": "Amazon Bedrock Managed Agents for OpenAI",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+    },
+    {
+      "headline": "Claude Desktop Scanner",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+    },
+    {
+      "headline": "Perplexity",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+    },
+    {
+      "headline": "Gmail AI",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+    },
+    {
+      "headline": "India’s AI Funding Surge 2026",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+    },
+    {
+      "headline": "Orlando Tesla‑Alumni Startup",
+      "sent_at": "2026-12-29T07:34:52.376351+00:00"
     }
   ]
 }
