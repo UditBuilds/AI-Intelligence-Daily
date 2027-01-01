@@ -1,56 +1,32 @@
 {
   "sent": [
     {
-      "headline": "Claude Opus 4",
-      "sent_at": "2026-12-29T01:01:40.636555+00:00"
+      "headline": "Grok 4.7",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     },
     {
-      "headline": "Claude Desktop",
-      "sent_at": "2026-12-29T01:01:40.636555+00:00"
+      "headline": "Grok 5",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     },
     {
-      "headline": "Willow Notetaker",
-      "sent_at": "2026-12-29T01:01:40.636555+00:00"
+      "headline": "Gemini Offline Chat",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     },
     {
-      "headline": "Perplexity",
-      "sent_at": "2026-12-29T01:01:40.636555+00:00"
+      "headline": "Machine Studying",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     },
     {
-      "headline": "Startup funding dip 7 % to $10.3 B (2026)",
-      "sent_at": "2026-12-29T01:01:40.636555+00:00"
+      "headline": "Unsloth Creative Studio",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     },
     {
-      "headline": "ETtech State of Startups Survey",
-      "sent_at": "2026-12-29T01:01:40.636555+00:00"
+      "headline": "Fintech & AI Corner",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     },
     {
-      "headline": "Claude Opus 5.6",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
-    },
-    {
-      "headline": "Amazon Bedrock Managed Agents for OpenAI",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
-    },
-    {
-      "headline": "Claude Desktop Scanner",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
-    },
-    {
-      "headline": "Perplexity",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
-    },
-    {
-      "headline": "Gmail AI",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
-    },
-    {
-      "headline": "India’s AI Funding Surge 2026",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
-    },
-    {
-      "headline": "Orlando Tesla‑Alumni Startup",
-      "sent_at": "2026-12-29T07:34:52.376351+00:00"
+      "headline": "DALPHA",
+      "sent_at": "2027-01-01T01:01:37.376249+00:00"
     }
   ]
 }
