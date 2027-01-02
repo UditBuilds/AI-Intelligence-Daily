@@ -1,32 +1,24 @@
 {
   "sent": [
     {
-      "headline": "Grok 4.7",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
+      "headline": "Claude Opus 6",
+      "sent_at": "2027-01-02T01:01:53.999538+00:00"
     },
     {
-      "headline": "Grok 5",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
+      "headline": "SLMCoach",
+      "sent_at": "2027-01-02T01:01:53.999538+00:00"
     },
     {
-      "headline": "Gemini Offline Chat",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
+      "headline": "Plaud",
+      "sent_at": "2027-01-02T01:01:53.999538+00:00"
     },
     {
-      "headline": "Machine Studying",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
+      "headline": "US AI Funding 2026",
+      "sent_at": "2027-01-02T01:01:53.999538+00:00"
     },
     {
-      "headline": "Unsloth Creative Studio",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
-    },
-    {
-      "headline": "Fintech & AI Corner",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
-    },
-    {
-      "headline": "DALPHA",
-      "sent_at": "2027-01-01T01:01:37.376249+00:00"
+      "headline": "Indian‑American Founder Deals 2026",
+      "sent_at": "2027-01-02T01:01:53.999538+00:00"
     }
   ]
 }
